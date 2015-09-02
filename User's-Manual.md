@@ -47,22 +47,22 @@ Ships are organized into groups and fleets which are used for exploration, scout
 ## Ship Types
 Each player can design ship types, which are unique to that player, by specifying: name, drive mass (the power of the hyperdrive engines), attacks (the number of guns), weapons mass (the strength of the guns), shields mass (the power of the shields generator), and cargo mass (the size of the cargo bay). Drive mass, weapons mass, shields mass, and cargo mass must equal zero or be equal to or greater than one. Thus, drive mass 0.00 and 1.50 are allowed but drive mass 0.75 is not. Attacks must be an integer. Some example ship types are:
 
-`                  D    A     W      S      C`
-`Drone            1.00   0   0.00   0.00   0.00`
-`Flak             1.00   0   0.00   2.00   0.00`
-`FastFlak         1.01   0   0.00   1.01   0.00`
-`Fighter          2.48   1   1.20   1.27   0.00`
-`Gunship          4.00   2   2.00   4.00   0.00`
-`Destroyer        6.00   3   4.00   4.00   0.00`
-`Cruiser         16.50  30   1.50   9.75   0.00`
-`BattleCruiser   49.50  25   3.00   9.50   1.00`
-`Battleship      33.00   3  25.00  16.00   1.00`
-`BattleStation   99.00   1  50.00  49.00   0.00`
-`OrbitalFort      0.00  11  10.00  39.00   0.00`
-`SpaceGun         0.00   1   9.90   9.90   0.00`
-`Hauler           2.00   0   0.00   0.00   1.00`
-`Freighter       30.00   0   0.00   9.50  10.00`
-`MegaFreighter  120.00   0   0.00  38.43  39.57`
+`                  D    A     W      S      C
+Drone            1.00   0   0.00   0.00   0.00
+Flak             1.00   0   0.00   2.00   0.00
+FastFlak         1.01   0   0.00   1.01   0.00
+Fighter          2.48   1   1.20   1.27   0.00
+Gunship          4.00   2   2.00   4.00   0.00
+Destroyer        6.00   3   4.00   4.00   0.00
+Cruiser         16.50  30   1.50   9.75   0.00
+BattleCruiser   49.50  25   3.00   9.50   1.00
+Battleship      33.00   3  25.00  16.00   1.00
+BattleStation   99.00   1  50.00  49.00   0.00
+OrbitalFort      0.00  11  10.00  39.00   0.00
+SpaceGun         0.00   1   9.90   9.90   0.00
+Hauler           2.00   0   0.00   0.00   1.00
+Freighter       30.00   0   0.00   9.50  10.00
+MegaFreighter  120.00   0   0.00  38.43  39.57`
 
 Players can change the name of an existing ship type. Ship types can be eliminated if no ships of that type exist or are under construction.
 
