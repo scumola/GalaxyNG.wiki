@@ -1,6 +1,7 @@
 Join a new game:
 To join a new game send an email to the GalaxyNG game server (e.g. server@somewhere.com) with the subject "Join GameName." You will receive a confirmation email from the server. To find a game, subscribe to GalaxyNG-Players or visit a GalaxyNG server:
 
+### Still functioning servers as of this update:
 * Koala GalaxyNG Server: http://www.mykoala.net/joomla/index.php
 * Nine Lives GalaxyNG Server: http://galaxy.gesserit.net/
 * Corona GalaxyNG Server: http://corona.int0x80.at/
