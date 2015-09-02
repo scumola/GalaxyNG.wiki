@@ -4,8 +4,8 @@ NOTE: GalaxyNG was popular in the 1990's and early 2000's and since then sadly, 
 
 | Viewer | Status | Galaxy Variants Supported | OS Supported | Battle Simulator | Charts| Move Editor| Help| Ship Designer| Automatic cargo handling| Intelligence Sharing| Forecast|
 | ------------- |:-:| -------------------------- | ----- | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| [[batsim | https://github.com/scumola/GalaxyNG/tree/master/tools ]] | | GalaxyNG | Win, Linux |yes | | | | | | |
-| [[dist | https://github.com/scumola/GalaxyNG/tree/master/tools ]] | | GalaxyNG | Win, Linux | | | | | | | |
+| [[batsim | https://github.com/scumola/GalaxyNG/tree/master/tools ]] | ok| GalaxyNG | Win, Linux |yes | | | | | | |
+| [[dist | https://github.com/scumola/GalaxyNG/tree/master/tools ]] | ok| GalaxyNG | Win, Linux | | | | | | | |
 | [[GalaxyChart | http://www.geocities.com/Heartland/Prairie/8110/galaxy/GalaxyChart.html ]] | gone | Galaxy Explorer | Any Java compatible | yes| yes| text editor with forecast | |yes |yes | yes| in move editor |
 | [[Galaxy Communicator | http://sourceforge.net/p/communicator ]] | ?| Standard, GalaxyNG | Win, Linux |yes | | text editor| yes| yes| | | |
 | [[Galaxy Information Center | http://developer.berlios.de/projects/gix/ ]] | gone | GalaxyNG |Linux | | | | | | | | |
