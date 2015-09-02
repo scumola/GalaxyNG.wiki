@@ -1228,6 +1228,6 @@ Players should be sure to end their messages with #END if they want to prevent t
 
 Note that players can also send messages to other races in their turn reports.
 
-Plain ASCII Text
+## Plain ASCII Text
 
 All email to the server must be sent in plain ASCII text. The server cannot interpret HTML formatted email. Multipart Text+HTML email can be used, however HTML messages sent to other players by the server will display the sender's true identity and password to the recipient! See Configuring Mail Clients to Send Plain ASCII Text for more information.
