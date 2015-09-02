@@ -1,1 +1,1 @@
-Welcome to the GalaxyNG wiki!
+User Manual: https://github.com/scumola/GalaxyNG/wiki/User's-Manual
