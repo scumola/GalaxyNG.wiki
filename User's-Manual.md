@@ -92,23 +92,23 @@ A ship with drive technology 4.00 is twice as fast as an equivalent ship with dr
 ## Ship Mass
 Ship types with zero or one attack have a ship mass of drive mass + weapon mass + shield mass + cargo mass. Each additional attack beyond the first adds 50% of the weapon mass to the ship mass. For example:
 
-`                  D   +     W   +    Additional    +     S   +   C   =  Ship`
-                                      `Attacks                           Mass`
-`Drone            1.00 +    0.00 +        0         +    0.00 +  0.00 =   1.00`
-`Flak             1.00 +    0.00 +        0         +    2.00 +  0.00 =   3.00`
-`FastFlak         1.01 +    0.00 +        0         +    1.01 +  0.00 =   2.02`
-`Fighter          2.48 +    1.20 +        0         +    1.27 +  0.00 =   4.95`
-`Gunship          4.00 +    2.00 + ( 1 *  2.00 / 2) +    4.00 +  0.00 =  11.00`
-`Destroyer        6.00 +    4.00 + ( 2 *  4.00 / 2) +    4.00 +  0.00 =  18.00`
-`Cruiser         16.50 +    1.50 + (29 *  1.50 / 2) +    9.75 +  0.00 =  49.50`
-`BattleCruiser   49.50 +    3.00 + (24 *  3.00 / 2) +    9.50 +  1.00 =  99.00`
-`Battleship      33.00 +   25.00 + ( 2 * 25.00 / 2) +   16.00 +  1.00 =  99.00`
-`BattleStation   99.00 +   50.00 +        0         +   49.00 +  0.00 = 198.00`
-`OrbitalFort      0.00 +   10.00 + (10 * 10.00 / 2) +   39.00 +  0.00 =  99.00`
-`SpaceGun         0.00 +    9.90 +        0         +    9.90 +  0.00 =  19.80`
-`Hauler           2.00 +    0.00 +        0         +    0.00 +  1.00 =   3.00`
-`Freighter       30.00 +    0.00 +        0         +    9.50 + 10.00 =  49.50`
-`MegaFreighter  120.00 +    0.00 +        0         +   38.43 + 39.57 = 198.00`
+			  D   +     W   +    Additional    +     S   +   C   =  Ship
+					      Attacks                           Mass
+	Drone            1.00 +    0.00 +        0         +    0.00 +  0.00 =   1.00
+	Flak             1.00 +    0.00 +        0         +    2.00 +  0.00 =   3.00
+	FastFlak         1.01 +    0.00 +        0         +    1.01 +  0.00 =   2.02
+	Fighter          2.48 +    1.20 +        0         +    1.27 +  0.00 =   4.95
+	Gunship          4.00 +    2.00 + ( 1 *  2.00 / 2) +    4.00 +  0.00 =  11.00
+	Destroyer        6.00 +    4.00 + ( 2 *  4.00 / 2) +    4.00 +  0.00 =  18.00
+	Cruiser         16.50 +    1.50 + (29 *  1.50 / 2) +    9.75 +  0.00 =  49.50
+	BattleCruiser   49.50 +    3.00 + (24 *  3.00 / 2) +    9.50 +  1.00 =  99.00
+	Battleship      33.00 +   25.00 + ( 2 * 25.00 / 2) +   16.00 +  1.00 =  99.00
+	BattleStation   99.00 +   50.00 +        0         +   49.00 +  0.00 = 198.00
+	OrbitalFort      0.00 +   10.00 + (10 * 10.00 / 2) +   39.00 +  0.00 =  99.00
+	SpaceGun         0.00 +    9.90 +        0         +    9.90 +  0.00 =  19.80
+	Hauler           2.00 +    0.00 +        0         +    0.00 +  1.00 =   3.00
+	Freighter       30.00 +    0.00 +        0         +    9.50 + 10.00 =  49.50
+	MegaFreighter  120.00 +    0.00 +        0         +   38.43 + 39.57 = 198.00
 
 ## Movement
 Ships are equipped with hyperspace drives, except ships with a drive mass of zero which remain forever at the planet where they were built. Hyperspace travel is only possible from one planet to another. Groups always travel at maximum speed in hyperspace, unless they are part of a fleet. Groups in hyperspace cannot participate in combat. Groups in hyperspace cannot be issued any orders, except reverse.
