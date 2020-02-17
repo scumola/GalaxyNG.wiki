@@ -1,2 +1,2 @@
-bigwebb@gmail.com
-joe@strout.net
+* bigwebb@gmail.com
+* joe@strout.net
